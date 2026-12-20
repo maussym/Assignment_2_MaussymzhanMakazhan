@@ -8,8 +8,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/maussym/Assignment2/internal/model"
-	"github.com/maussym/Assignment2/internal/store"
+	"github.com/maussym/Assignment_2_MaussymzhanMakazhan/model"
+	"github.com/maussym/Assignment_2_MaussymzhanMakazhan/store"
 )
 
 type API struct {
