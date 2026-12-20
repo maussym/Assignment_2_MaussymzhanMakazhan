@@ -4,7 +4,7 @@ import (
 	"log"
 	"time"
 
-	"github.com/maussym/Assignment2/internal/model"
+	"github.com/maussym/Assignment_2_MaussymzhanMakazhan/model"
 )
 
 func Run(stop <-chan struct{}, stats func() model.Stats) {
